@@ -1,7 +1,7 @@
 url: $RESTAURANT_LES_JARDINIERS
-status: down
-code: 503
-responseTime: 900
-lastUpdated: 2026-12-19T15:48:44.063Z
+status: up
+code: 200
+responseTime: 957
+lastUpdated: 2026-12-19T19:44:00.038Z
 startTime: 2023-06-05T15:29:37.000Z
 generator: Upptime <https://github.com/upptime/upptime>
