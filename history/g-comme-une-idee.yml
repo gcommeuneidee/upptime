@@ -1,7 +1,7 @@
 url: $G_COMME_UNE_IDEE
-status: down
-code: 503
-responseTime: 689
-lastUpdated: 2026-12-24T02:42:39.461Z
+status: up
+code: 200
+responseTime: 792
+lastUpdated: 2026-12-24T03:00:14.765Z
 startTime: 2022-11-21T09:45:35.000Z
 generator: Upptime <https://github.com/upptime/upptime>
