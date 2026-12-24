@@ -1,7 +1,7 @@
 url: $INOVAMED
-status: up
-code: 200
-responseTime: 1040
-lastUpdated: 2026-12-23T03:18:00.925Z
+status: down
+code: 503
+responseTime: 485
+lastUpdated: 2026-12-24T02:47:55.427Z
 startTime: 2024-04-08T08:53:42.900Z
 generator: Upptime <https://github.com/upptime/upptime>
