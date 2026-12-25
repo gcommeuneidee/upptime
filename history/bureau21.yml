@@ -1,7 +1,7 @@
 url: $BUREAU_21
-status: up
-code: 200
-responseTime: 919
-lastUpdated: 2026-12-24T02:59:58.593Z
+status: down
+code: 503
+responseTime: 487
+lastUpdated: 2026-12-25T02:17:11.217Z
 startTime: 2025-04-17T09:19:36.087Z
 generator: Upptime <https://github.com/upptime/upptime>
