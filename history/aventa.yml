@@ -1,7 +1,7 @@
 url: $AVENTA
-status: up
-code: 200
-responseTime: 1107
-lastUpdated: 2026-12-24T02:59:51.645Z
+status: down
+code: 503
+responseTime: 489
+lastUpdated: 2026-12-25T02:16:52.364Z
 startTime: 2026-01-15T08:41:48.674Z
 generator: Upptime <https://github.com/upptime/upptime>
